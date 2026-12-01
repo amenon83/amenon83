@@ -63,31 +63,31 @@ I'm **Arnav Menon**, a Ph.D. student in the **Nuclear & Radiological Engineering
 <sub>The latest <b>physics.med-ph</b> preprints from <a href="https://arxiv.org/list/physics.med-ph/recent">arXiv</a>, auto-refreshed weekly by a GitHub Action. A snapshot of where the field is moving.</sub>
 
 <!-- ARXIV-FEED:START -->
-**[Receptor Abundance Alone Underpredicts Red Blood Cell Adhesion in Gaucher Disease](https://arxiv.org/abs/2611.27960v1)**  
-_Zhaojie Chai, Pierre A. Buffet, Melanie Franco et al. · 2026-11-20_  
-Red blood cells (RBCs) in Gaucher disease (GD) adhere abnormally to vessel walls and carry more Lutheran/basal cell adhesion molecule (Lu/BCAM), a laminin receptor. Whether receptor abundance sets…
+**[MedGeomBench-Core: Source-referenced regression testing of quantitative and spatial fidelity in medical image conversion](https://arxiv.org/abs/2611.39139v1)**  
+_Yuntao Wang · 2026-11-28_  
+Background: Medical image conversion can preserve arrays while changing their physical positions. We developed a source-referenced regression workflow with explicit quantitative and spatial…
 
-**[ReCoFlow-MRI: Few-Step Conditional Flow Matching for GNL-Induced Nonlinear MRI Reconstruction](https://arxiv.org/abs/2611.27590v1)**  
-_Qidi Luo, Hongli Chen, Jialiang Zhang et al. · 2026-11-20_  
-Objective: Accelerated magnetic resonance imaging (MRI) reconstruction is challenging in the presence of gradient nonlinearity (GNL). GNL-induced nonlinear spatial encoding causes geometric…
+**[PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography](https://arxiv.org/abs/2611.39080v1)**  
+_Gangwon Jeong, Mark A. Anastasio · 2026-11-28_  
+Optimization-based image reconstruction in ultrasound computed tomography (USCT) and photoacoustic computed tomography (PACT) requires accurate signal predictions and parameter gradients. We present…
 
-**[Optical Scintillation Imaging for Dynamic Source Tracking Dosimetry During Prostate HDR Brachytherapy](https://arxiv.org/abs/2611.27146v1)**  
-_Kevin Willy, Megan Clark, Petr Bruza et al. · 2026-11-20_  
-High-dose-rate (HDR) brachytherapy is highly conformal, but its accuracy depends on catheter and source placement, and clinical workflows lack real-time in vivo dosimetry (IVD) that verifies delivery…
+**[PET-GeoM: Exact determination of two-photon geometric efficiency for arbitrary source positions in cylindrical PET scanners](https://arxiv.org/abs/2611.37729v1)**  
+_Wojciech Zdeb, Mateusz Bała, Beatrix C. Hiesmayr et al. · 2026-11-27_  
+The sensitivity of a positron emission tomography (PET) scanner depends on the source position, yet closed-form results for the two-photon geometric efficiency exist only on the scanner axis, and the…
 
-**[Three-Dimensional Ultrasound Localization Microscopy Using Hadamard-Encoded Multipulse and 4D Denoising on a 256-Channel System with a 1024-element Matrix Array: A Feasibility Study in Human Kidney Transplants](https://arxiv.org/abs/2611.26751v1)**  
-_U-Wai Lok, Jingke Zhang, Jingyi Yin et al. · 2026-11-19_  
-Three-dimensional ultrasound localization microscopy (3D ULM) enables volumetric visualization of microvasculature beyond the acoustic diffraction limit, but its clinical translation remains limited…
+**[Tissue-Aware Digital Twins for Fluence and Skin Tone Modeling in Photoacoustic Imaging](https://arxiv.org/abs/2611.37650v1)**  
+_Moritz Schillinger, Maja Schlereth, Felix Wachter et al. · 2026-11-27_  
+Quantitative photoacoustic imaging (PAI) remains challenging because light fluence decays with depth and varies with wavelength, introducing strong biases in measured signal intensities. These…
 
-**[Transition Dynamics Matter: Hidden Markov Scoring of Epileptogenic Channels in SEEG](https://arxiv.org/abs/2611.26142v1)**  
-_Giulia Tacconi, Federico Mason, Lorenzo Ferri et al. · 2026-11-19_  
-Stereo-electroencephalography (SEEG) represents the most effective technique for the detection of the Epileptogenic Zone (EZ) in drug-resistant epilepsy. This procedure produces a multi-dimensional…
+**[Biophysical Scaling Laws of Radiation Cell Death: Chromosome-Arm Targets, Genome-Size Amplification, Apparent Biphasic Recovery, and Multiscale Hierarchy](https://arxiv.org/abs/2611.37060v1)**  
+_Yuichiro Manabe, Yukitoshi Hirota, Yoko Akiyama et al. · 2026-11-27_  
+Shibata et al. (J. Theor. Biol. 637, 112620, 2026) added first-order sub-lethal damage recovery to the multi-target cell-killing model, reproducing the Elkind and Sutton (1960) V79 split-dose data…
 
-**[Physics-Informed Deep Learning for Shear Wave Speed Estimation in MR Elastography](https://arxiv.org/abs/2611.26111v1)**  
-_Stefan Martin, Jakob Schattenfroh, Patrick Schuenke et al. · 2026-11-19_  
-Objective: Magnetic Resonance Elastography (MRE) is a non-invasive imaging technique for mapping biomechanical properties of in vivo tissue, including shear wave speed (SWS), but involves…
+**[Nanoparticle radiosensitization: a mass-energy-transfer extension of the compound Poisson killing model to high-Z nanoparticle-mediated local-dose and radiolysis enhancement](https://arxiv.org/abs/2611.36492v1)**  
+_Xinglan Qin, Zixu Zhao, Xiaolong Sha et al. · 2026-11-26_  
+To quantify the biological effectiveness of high-Z nanoparticle radiosensitization, the compound Poisson killing(CPK)model, originally for nanoparticle surface mediated biochemical enhancement, is…
 
-_Updated: 2026-11-24 · source: arXiv physics.med-ph_
+_Updated: 2026-12-01 · source: arXiv physics.med-ph_
 <!-- ARXIV-FEED:END -->
 
 ---
