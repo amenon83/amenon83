@@ -63,31 +63,31 @@ I'm **Arnav Menon**, a Ph.D. student in the **Nuclear & Radiological Engineering
 <sub>The latest <b>physics.med-ph</b> preprints from <a href="https://arxiv.org/list/physics.med-ph/recent">arXiv</a>, auto-refreshed weekly by a GitHub Action. A snapshot of where the field is moving.</sub>
 
 <!-- ARXIV-FEED:START -->
-**[MedGeomBench-Core: Source-referenced regression testing of quantitative and spatial fidelity in medical image conversion](https://arxiv.org/abs/2611.39139v1)**  
-_Yuntao Wang · 2026-11-28_  
-Background: Medical image conversion can preserve arrays while changing their physical positions. We developed a source-referenced regression workflow with explicit quantitative and spatial…
+**[A new actor for ultrafast optical Monte Carlo simulations in GATE10](https://arxiv.org/abs/2612.07884v1)**  
+_Stephan Naunheim, Brandon Pardi, Elizabeth Melton et al. · 2026-12-04_  
+Monte Carlo simulations of scintillation detectors either track every optical photon, which restricts them to single detectors and modest statistics, or omit optical photon transport and lose the…
 
-**[PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography](https://arxiv.org/abs/2611.39080v1)**  
-_Gangwon Jeong, Mark A. Anastasio · 2026-11-28_  
-Optimization-based image reconstruction in ultrasound computed tomography (USCT) and photoacoustic computed tomography (PACT) requires accurate signal predictions and parameter gradients. We present…
+**[Addressing Radiation Protection in the Commercial Space Era](https://arxiv.org/abs/2612.07653v1)**  
+_Nicholas N. Stoffle, Roger A. Gard, Ted Duchesne et al. · 2026-12-04_  
+Protection of astronaut crew members from the effects of space radiation is not a novel issue; however, the changing landscape of commercial space regulation presents an increased need for commercial…
 
-**[PET-GeoM: Exact determination of two-photon geometric efficiency for arbitrary source positions in cylindrical PET scanners](https://arxiv.org/abs/2611.37729v1)**  
-_Wojciech Zdeb, Mateusz Bała, Beatrix C. Hiesmayr et al. · 2026-11-27_  
-The sensitivity of a positron emission tomography (PET) scanner depends on the source position, yet closed-form results for the two-photon geometric efficiency exist only on the scanner axis, and the…
+**[Digital confocal imaging of in vivo human retina using oblique illumination](https://arxiv.org/abs/2612.07592v1)**  
+_N. P. Klooster, F. Zeisberger, S. A. Thakur et al. · 2026-12-04_  
+High-resolution 3D retinal imaging is typically achieved with confocal optical coherence tomography (OCT) using hardware adaptive optics (AO) to correct ocular aberrations. However, due to a physical…
 
-**[Tissue-Aware Digital Twins for Fluence and Skin Tone Modeling in Photoacoustic Imaging](https://arxiv.org/abs/2611.37650v1)**  
-_Moritz Schillinger, Maja Schlereth, Felix Wachter et al. · 2026-11-27_  
-Quantitative photoacoustic imaging (PAI) remains challenging because light fluence decays with depth and varies with wavelength, introducing strong biases in measured signal intensities. These…
+**[Beam angle optimization for intensity-modulated radiation therapy using iterative quantum annealing with a surrogate model](https://arxiv.org/abs/2612.07258v1)**  
+_Xinru Liu, Manabu Machida · 2026-12-04_  
+(Objective) In intensity-modulated radiation therapy (IMRT), the selection of beam angles strongly affects the dose to organs at risk (OARs), and limiting the number of beams shortens the treatment…
 
-**[Biophysical Scaling Laws of Radiation Cell Death: Chromosome-Arm Targets, Genome-Size Amplification, Apparent Biphasic Recovery, and Multiscale Hierarchy](https://arxiv.org/abs/2611.37060v1)**  
-_Yuichiro Manabe, Yukitoshi Hirota, Yoko Akiyama et al. · 2026-11-27_  
-Shibata et al. (J. Theor. Biol. 637, 112620, 2026) added first-order sub-lethal damage recovery to the multi-target cell-killing model, reproducing the Elkind and Sutton (1960) V79 split-dose data…
+**[Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver](https://arxiv.org/abs/2612.05822v1)**  
+_Yanglei Wu, Hossein S. Aghamiry, Jakob Schattenfroh et al. · 2026-12-03_  
+Purpose: To improve the anatomical fidelity of multifrequency liver magnetic resonance elastography (MRE) by suppressing blood signal and reducing artifacts at vessel-parenchyma interfaces. Methods…
 
-**[Nanoparticle radiosensitization: a mass-energy-transfer extension of the compound Poisson killing model to high-Z nanoparticle-mediated local-dose and radiolysis enhancement](https://arxiv.org/abs/2611.36492v1)**  
-_Xinglan Qin, Zixu Zhao, Xiaolong Sha et al. · 2026-11-26_  
-To quantify the biological effectiveness of high-Z nanoparticle radiosensitization, the compound Poisson killing(CPK)model, originally for nanoparticle surface mediated biochemical enhancement, is…
+**[In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions](https://arxiv.org/abs/2612.05806v1)**  
+_Yanglei Wu, Yishi Wang, Jakob Schattenfroh et al. · 2026-12-03_  
+MRI-derived measures of tissue volume, water diffusivity, myelin-associated macromolecular properties, and viscoelasticity provide complementary information about brain tissue. The limited spatial…
 
-_Updated: 2026-12-01 · source: arXiv physics.med-ph_
+_Updated: 2026-12-08 · source: arXiv physics.med-ph_
 <!-- ARXIV-FEED:END -->
 
 ---
