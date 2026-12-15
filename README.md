@@ -63,31 +63,31 @@ I'm **Arnav Menon**, a Ph.D. student in the **Nuclear & Radiological Engineering
 <sub>The latest <b>physics.med-ph</b> preprints from <a href="https://arxiv.org/list/physics.med-ph/recent">arXiv</a>, auto-refreshed weekly by a GitHub Action. A snapshot of where the field is moving.</sub>
 
 <!-- ARXIV-FEED:START -->
-**[A new actor for ultrafast optical Monte Carlo simulations in GATE10](https://arxiv.org/abs/2612.07884v1)**  
-_Stephan Naunheim, Brandon Pardi, Elizabeth Melton et al. · 2026-12-04_  
-Monte Carlo simulations of scintillation detectors either track every optical photon, which restricts them to single detectors and modest statistics, or omit optical photon transport and lose the…
+**[TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery](https://arxiv.org/abs/2612.22915v1)**  
+_Mehmet Ozan Unal, Hasan Taşkın, Metin Ertas et al. · 2026-12-14_  
+Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work…
 
-**[Addressing Radiation Protection in the Commercial Space Era](https://arxiv.org/abs/2612.07653v1)**  
-_Nicholas N. Stoffle, Roger A. Gard, Ted Duchesne et al. · 2026-12-04_  
-Protection of astronaut crew members from the effects of space radiation is not a novel issue; however, the changing landscape of commercial space regulation presents an increased need for commercial…
+**[Thermal Origin of Tumor Treating Fields-Associated Proliferation Inhibition in an In Vitro U87MG Model](https://arxiv.org/abs/2612.22299v1)**  
+_Burak Altun, Aracelys García-Moreno, Leslie Vallet et al. · 2026-12-14_  
+Objective: This study aimed to determine whether the reduction in U87MG proliferation observed during Tumor Treating Fields (TTFields) delivery under uniform field exposure conditions is caused by…
 
-**[Digital confocal imaging of in vivo human retina using oblique illumination](https://arxiv.org/abs/2612.07592v1)**  
-_N. P. Klooster, F. Zeisberger, S. A. Thakur et al. · 2026-12-04_  
-High-resolution 3D retinal imaging is typically achieved with confocal optical coherence tomography (OCT) using hardware adaptive optics (AO) to correct ocular aberrations. However, due to a physical…
+**[Panoptes: An open source multi-camera 3D digital image correlation framework for in vivo geometry and deformation measurement](https://arxiv.org/abs/2612.21800v1)**  
+_Roland Surlis, Kevin Moerman · 2026-12-14_  
+Three-dimensional digital image correlation (DIC) is established in experimental biomechanics, but application to whole limb segments is limited by the field of view of a single stereo camera pair…
 
-**[Beam angle optimization for intensity-modulated radiation therapy using iterative quantum annealing with a surrogate model](https://arxiv.org/abs/2612.07258v1)**  
-_Xinru Liu, Manabu Machida · 2026-12-04_  
-(Objective) In intensity-modulated radiation therapy (IMRT), the selection of beam angles strongly affects the dose to organs at risk (OARs), and limiting the number of beams shortens the treatment…
+**[Decoding of visual image categories with time-domain fNIRS](https://arxiv.org/abs/2612.20661v1)**  
+_Gao Wang, Yingying Huang, Oliver D. Neill et al. · 2026-12-13_  
+Decoding what a person sees from their brain activity is well established with functional magnetic resonance imaging, but is confined to dedicated imaging facilities. Practical brain-computer…
 
-**[Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver](https://arxiv.org/abs/2612.05822v1)**  
-_Yanglei Wu, Hossein S. Aghamiry, Jakob Schattenfroh et al. · 2026-12-03_  
-Purpose: To improve the anatomical fidelity of multifrequency liver magnetic resonance elastography (MRE) by suppressing blood signal and reducing artifacts at vessel-parenchyma interfaces. Methods…
+**[Generalized Hierarchical Block Encoding for Matrix Product State Compression of Arbitrary-Dimensional Data](https://arxiv.org/abs/2612.19710v1)**  
+_Max G. Richter, Myron Theocharakis, Alan Piovesana et al. · 2026-12-12_  
+Scientific imaging and simulation produce arrays that are large, multi-dimensional and costly to store, and the redundancy worth exploiting runs across all of their axes at once. Quantum-inspired…
 
-**[In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions](https://arxiv.org/abs/2612.05806v1)**  
-_Yanglei Wu, Yishi Wang, Jakob Schattenfroh et al. · 2026-12-03_  
-MRI-derived measures of tissue volume, water diffusivity, myelin-associated macromolecular properties, and viscoelasticity provide complementary information about brain tissue. The limited spatial…
+**[Quantitative time-of-flight cascade gamma-ray imaging of 225Ac on a 148-cm long-axial-field-of-view PET: a Monte Carlo feasibility study with 3D rotational-hyperboloid reconstruction](https://arxiv.org/abs/2612.19686v1)**  
+_Xiangxi Meng, Xin Zhao, Zhengkun Dong et al. · 2026-12-12_  
+Targeted alpha-particle therapy with 225Ac (T1/2 = 9.92 d) delivers potent efficacy, yet direct post-therapy dosimetry remains constrained by low administered activities (4-20 MBq) and the absence of…
 
-_Updated: 2026-12-08 · source: arXiv physics.med-ph_
+_Updated: 2026-12-15 · source: arXiv physics.med-ph_
 <!-- ARXIV-FEED:END -->
 
 ---
