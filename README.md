@@ -63,31 +63,31 @@ I'm **Arnav Menon**, a Ph.D. student in the **Nuclear & Radiological Engineering
 <sub>The latest <b>physics.med-ph</b> preprints from <a href="https://arxiv.org/list/physics.med-ph/recent">arXiv</a>, auto-refreshed weekly by a GitHub Action. A snapshot of where the field is moving.</sub>
 
 <!-- ARXIV-FEED:START -->
-**[TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery](https://arxiv.org/abs/2612.22915v1)**  
-_Mehmet Ozan Unal, Hasan Taşkın, Metin Ertas et al. · 2026-12-14_  
-Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work…
+**[Microstructured anthropomorphic skull phantoms for transcranial ultrasound](https://arxiv.org/abs/2612.31258v1)**  
+_Saskia Menzer, Amelie Wüllner, Leonie Lentz et al. · 2026-12-18_  
+Ultrasound is strongly distorted and attenuated by human skull bone, which is a persistent challenge for transcranial ultrasound applications, specifically photoacoustic imaging (PAI) and focused…
 
-**[Thermal Origin of Tumor Treating Fields-Associated Proliferation Inhibition in an In Vitro U87MG Model](https://arxiv.org/abs/2612.22299v1)**  
-_Burak Altun, Aracelys García-Moreno, Leslie Vallet et al. · 2026-12-14_  
-Objective: This study aimed to determine whether the reduction in U87MG proliferation observed during Tumor Treating Fields (TTFields) delivery under uniform field exposure conditions is caused by…
+**[Information Limits on Regression-Without-Truth Evaluation of Quantitative Imaging Methods](https://arxiv.org/abs/2612.31198v1)**  
+_Yan Liu, Abhinav K. Jha · 2026-12-18_  
+Purpose: Objective evaluation of quantitative imaging (QI) methods requires ground truth, which is typically unavailable clinically. Regression-without-truth (RWT)-based no-gold-standard evaluation…
 
-**[Panoptes: An open source multi-camera 3D digital image correlation framework for in vivo geometry and deformation measurement](https://arxiv.org/abs/2612.21800v1)**  
-_Roland Surlis, Kevin Moerman · 2026-12-14_  
-Three-dimensional digital image correlation (DIC) is established in experimental biomechanics, but application to whole limb segments is limited by the field of view of a single stereo camera pair…
+**[Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography](https://arxiv.org/abs/2612.31054v1)**  
+_Ahmed Kallala, Daniel Frey, Theresa Hiu et al. · 2026-12-18_  
+With the development of the first human-scale dark-field computed tomography (DFCT) prototype, clinical translation of functional pulmonary imaging based on small-angle X-ray scattering has become…
 
-**[Decoding of visual image categories with time-domain fNIRS](https://arxiv.org/abs/2612.20661v1)**  
-_Gao Wang, Yingying Huang, Oliver D. Neill et al. · 2026-12-13_  
-Decoding what a person sees from their brain activity is well established with functional magnetic resonance imaging, but is confined to dedicated imaging facilities. Practical brain-computer…
+**[Covariance of photon-counting CT under paralyzable pulse pileup: Count-count and count-integral correlations and their implications for spectral imaging](https://arxiv.org/abs/2612.30908v1)**  
+_Yukang Song, Hao Zhou, Yifan Deng et al. · 2026-12-18_  
+Purpose. Pulse pileup alters the means and covariances of detector signals in photon-counting computed tomography (CT). We develop a unified analytical covariance model for counting-only and…
 
-**[Generalized Hierarchical Block Encoding for Matrix Product State Compression of Arbitrary-Dimensional Data](https://arxiv.org/abs/2612.19710v1)**  
-_Max G. Richter, Myron Theocharakis, Alan Piovesana et al. · 2026-12-12_  
-Scientific imaging and simulation produce arrays that are large, multi-dimensional and costly to store, and the redundancy worth exploiting runs across all of their axes at once. Quantum-inspired…
+**[Towards fast and accurate dose calculation for Very High-Energy Electron therapy: a comparison of analytical, Monte Carlo, and AI approaches](https://arxiv.org/abs/2612.30687v1)**  
+_Elena Fogazzi, Samir Shivaji Schulz, Louis Ermeneux et al. · 2026-12-18_  
+Background: Very high-energy electron (VHEE) beams are promising for FLASH radiotherapy (RT), combining deep penetration with potential normal-tissue sparing at ultra-high dose rates (UHDR). Clinical…
 
-**[Quantitative time-of-flight cascade gamma-ray imaging of 225Ac on a 148-cm long-axial-field-of-view PET: a Monte Carlo feasibility study with 3D rotational-hyperboloid reconstruction](https://arxiv.org/abs/2612.19686v1)**  
-_Xiangxi Meng, Xin Zhao, Zhengkun Dong et al. · 2026-12-12_  
-Targeted alpha-particle therapy with 225Ac (T1/2 = 9.92 d) delivers potent efficacy, yet direct post-therapy dosimetry remains constrained by low administered activities (4-20 MBq) and the absence of…
+**[pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis](https://arxiv.org/abs/2612.30026v1)**  
+_Teng Zhang, Boxiao Yu, Wei Shao et al. · 2026-12-18_  
+Longitudinal tau positron emission tomography (PET) enables the assessment of regional changes in tau burden in Alzheimer's disease. However, repeated PET scans are costly and expose participants to…
 
-_Updated: 2026-12-15 · source: arXiv physics.med-ph_
+_Updated: 2026-12-21 · source: arXiv physics.med-ph_
 <!-- ARXIV-FEED:END -->
 
 ---
