@@ -63,31 +63,31 @@ I'm **Arnav Menon**, a Ph.D. student in the **Nuclear & Radiological Engineering
 <sub>The latest <b>physics.med-ph</b> preprints from <a href="https://arxiv.org/list/physics.med-ph/recent">arXiv</a>, auto-refreshed weekly by a GitHub Action. A snapshot of where the field is moving.</sub>
 
 <!-- ARXIV-FEED:START -->
-**[Microstructured anthropomorphic skull phantoms for transcranial ultrasound](https://arxiv.org/abs/2612.31258v1)**  
-_Saskia Menzer, Amelie Wüllner, Leonie Lentz et al. · 2026-12-18_  
-Ultrasound is strongly distorted and attenuated by human skull bone, which is a persistent challenge for transcranial ultrasound applications, specifically photoacoustic imaging (PAI) and focused…
+**[Stochastic analysis of spatio-temporal proximity in particle beams at ultra-high dose rate irradiation and interplay with radiation chemistry scales](https://arxiv.org/abs/2612.40823v1)**  
+_Lorenzo Castelli, Daniele Micheletti, Igor Bodrenko et al. · 2026-12-24_  
+Several hypotheses for the effects of ultra-high dose rate (UHDR) irradiation require multiple particle tracks to contribute to the same region within the lifetime of the relevant chemical species…
 
-**[Information Limits on Regression-Without-Truth Evaluation of Quantitative Imaging Methods](https://arxiv.org/abs/2612.31198v1)**  
-_Yan Liu, Abhinav K. Jha · 2026-12-18_  
-Purpose: Objective evaluation of quantitative imaging (QI) methods requires ground truth, which is typically unavailable clinically. Regression-without-truth (RWT)-based no-gold-standard evaluation…
+**[NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction](https://arxiv.org/abs/2612.40511v1)**  
+_Hao Wang, Song Hou, Zhaoying Bian et al. · 2026-12-24_  
+A central challenge in sparse-view computed tomography (CT) reconstruction is combining learned artifact reduction with the geometric adaptability of analytic filtered backprojection across diverse…
 
-**[Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography](https://arxiv.org/abs/2612.31054v1)**  
-_Ahmed Kallala, Daniel Frey, Theresa Hiu et al. · 2026-12-18_  
-With the development of the first human-scale dark-field computed tomography (DFCT) prototype, clinical translation of functional pulmonary imaging based on small-angle X-ray scattering has become…
+**[Patient-CT-based Monte Carlo generation and evaluation of paired dose and local Cherenkov data](https://arxiv.org/abs/2612.40047v1)**  
+_Xianghuan He, Changyu Sun, Yao Hao et al. · 2026-12-23_  
+We developed and evaluated a patient CT-based Monte Carlo (MC) method to determine where local Cherenkov photon creation follows absorbed dose in heterogeneous anatomy under clinical treatment plans…
 
-**[Covariance of photon-counting CT under paralyzable pulse pileup: Count-count and count-integral correlations and their implications for spectral imaging](https://arxiv.org/abs/2612.30908v1)**  
-_Yukang Song, Hao Zhou, Yifan Deng et al. · 2026-12-18_  
-Purpose. Pulse pileup alters the means and covariances of detector signals in photon-counting computed tomography (CT). We develop a unified analytical covariance model for counting-only and…
+**[Transverse polarization in neuromodulation](https://arxiv.org/abs/2612.39977v1)**  
+_Santiago Osorio Jurado, Boshuo Wang, Marom Bikson · 2026-12-23_  
+Transverse polarization (TP) and the cable equation (CE) are treated as orthogonal theoretical frameworks, both developed as tractable solutions to the full three-dimensional boundary-value problem…
 
-**[Towards fast and accurate dose calculation for Very High-Energy Electron therapy: a comparison of analytical, Monte Carlo, and AI approaches](https://arxiv.org/abs/2612.30687v1)**  
-_Elena Fogazzi, Samir Shivaji Schulz, Louis Ermeneux et al. · 2026-12-18_  
-Background: Very high-energy electron (VHEE) beams are promising for FLASH radiotherapy (RT), combining deep penetration with potential normal-tissue sparing at ultra-high dose rates (UHDR). Clinical…
+**[VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection](https://arxiv.org/abs/2612.39259v1)**  
+_Yusuf Talha Başak, Mehmet Ozan Ünal, Metin Ertaş et al. · 2026-12-23_  
+The development and evaluation of low-dose digital breast tomosynthesis (DBT) reconstruction methods require projection data acquired at different dose levels and corresponding full-dose reference…
 
-**[pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis](https://arxiv.org/abs/2612.30026v1)**  
-_Teng Zhang, Boxiao Yu, Wei Shao et al. · 2026-12-18_  
-Longitudinal tau positron emission tomography (PET) enables the assessment of regional changes in tau burden in Alzheimer's disease. However, repeated PET scans are costly and expose participants to…
+**[Scaling Properties of Fisher Information in COVID-19 Time Series](https://arxiv.org/abs/2612.39168v1)**  
+_Hrvoje Stefancic, Heriberto Cabezas · 2026-12-23_  
+Fisher information measures important insights into the dynamics of various complex systems. Similarities of Fisher information calculated for different systems may indicate universalities of their…
 
-_Updated: 2026-12-21 · source: arXiv physics.med-ph_
+_Updated: 2026-12-28 · source: arXiv physics.med-ph_
 <!-- ARXIV-FEED:END -->
 
 ---
